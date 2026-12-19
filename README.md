@@ -49,7 +49,7 @@ proxies to `argocd-server` (plain HTTP; `server.insecure=true`):
 # on the node (persisted by tailscaled across reboots)
 IP=$(kubectl -n argocd get svc argocd-server -o jsonpath='{.spec.clusterIP}')
 tailscale serve --bg --https 443 http://$IP:80
-# -> https://<node>.<tailnet>.ts.net/   (this node: https://debian-aru-it3-01.skunk-garibaldi.ts.net/)
+# -> https://<node>.<tailnet>.ts.net/
 ```
 
 If the `argocd-server` Service is ever recreated, its ClusterIP changes: re-run the command with
