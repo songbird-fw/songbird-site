@@ -12,7 +12,7 @@ metadata:
 spec:
   acme:
     server: https://acme-v02.api.letsencrypt.org/directory
-    email: contact@songbird-fw.com
+    email: contact@songbird-fw.org
     privateKeySecretRef:
       name: letsencrypt-prod-account-key
     solvers:
@@ -27,7 +27,7 @@ metadata:
 spec:
   acme:
     server: https://acme-staging-v02.api.letsencrypt.org/directory
-    email: contact@songbird-fw.com
+    email: contact@songbird-fw.org
     privateKeySecretRef:
       name: letsencrypt-staging-account-key
     solvers:
