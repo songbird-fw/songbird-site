@@ -13,6 +13,8 @@ resources:
   - deploy/service.yaml
   - deploy/ingress.yaml
   - deploy/middleware-redirect-https.yaml
+  - deploy/networkpolicy.yaml
+  - deploy/quota.yaml
 configMapGenerator:
   - name: site-html
     files:

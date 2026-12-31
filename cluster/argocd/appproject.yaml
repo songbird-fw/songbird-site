@@ -1,0 +1,15 @@
+# One AppProject per tenant: this repository may only deploy into its own namespace.
+apiVersion: argoproj.io/v1alpha1
+kind: AppProject
+metadata:
+  name: songbird
+spec:
+  sourceRepos:
+    - https://github.com/songbird-fw/songbird-site.git
+  destinations:
+    - server: https://kubernetes.default.svc
+      namespace: songbird-site
+  clusterResourceWhitelist:
+    - group: ""
+      kind: Namespace
+      name: songbird-site

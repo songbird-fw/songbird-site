@@ -3,7 +3,7 @@ kind: Application
 metadata:
   name: songbird-site
 spec:
-  project: default
+  project: songbird
   source:
     repoURL: https://github.com/songbird-fw/songbird-site.git
     targetRevision: main
